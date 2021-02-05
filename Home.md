@@ -7,7 +7,7 @@ class Example:InheritClassOrInterface
 ### 클래스 설명
 예시 클래스입니다.
 
-### 변수
+### 클래스 변수
 | 변수명 | 설명 |
 | ------ | ------ |
 | `public int intVar` | public int형 변수 |
