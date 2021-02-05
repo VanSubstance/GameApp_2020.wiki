@@ -1,1 +1,25 @@
-Welcome to the GameApp_2020 wiki!
+**본 Wiki는 클래스의 정리를 위해 사용합니다.**
+-----
+# 게임오브젝트 이름
+## 클래스 이름
+class Example:InheritClassOrInterface
+
+### 클래스 설명
+예시 클래스입니다.
+
+### 변수
+| 변수명 | 설명 |
+| ------ | ------ |
+| `public int intVar` | public int형 변수 |
+| `private float floatVar` | private float형 변수 |
+| `public GameObject gameObject`| GameObject로 이루어진 객체를 연결해주는 public GameObject형 변수 |
+
+### private 함수
+| 함수명 | 설명 |
+| ------ | ------ |
+| `int privateFunc(float floatVar)` | float형 변수를 매개변수로 받고 int형 변수를 return해주는 private 함수 |
+
+### public 함수
+| 함수명 | 설명 |
+| ------ | ------ |
+| `int publicFunc(float floatVar)` | float형 변수를 매개변수로 받고 int형 변수를 return해주는 public 함수 |
