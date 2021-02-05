@@ -3,7 +3,7 @@ Wiki는 클래스의 정리를 위해 사용합니다. 변경사항이 생기면
 -----
 # 게임오브젝트 이름
 ## 클래스 이름
-class Example:InheritClassOrInterface
+**class ExampleClass:InheritClassOrInterface**
 
 ### 클래스 설명
 예시 클래스입니다.
