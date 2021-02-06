@@ -3,15 +3,12 @@
 - 덱 관리 버튼 → DeckCompositionUI
 - 대장간 버튼 → TowerTechManageUI
 
-# 상단 메뉴 UI(MenuUI)
+# 상단 메뉴 UI(TopMenuUI)
 레이어 : 최상위
 - 소지 재화 표시 UI(StatusUI)
-- 퀵메뉴 열람 버튼 → 퀵메뉴 패널  /// 별개의 UI일 수도 있음
 - 도감 버튼 → DictionaryUI
-- 상점 버튼 → StoreUI /// 밖으로 빼야할 가능성?
-- 설정 버튼 → SettingUI
-- (계정 버튼)  /// 통합 가능?
-- (도움말 버튼)
+- 상점 버튼 → StoreUI
+- 설정 및 계정 버튼 → SettingUI /// 잡다한 기능 포함
 
 # 월드 UI(WorldUI)
 레이어 : -1
